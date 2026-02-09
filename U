@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jasmine</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+#startScreen {
+    font-size: 1.8rem;
+    cursor: pointer;
+    opacity: 0;
+    animation: fadeIn 2s forwards;
+}
+
+#message {
+    display: none;
+    font-size: 2.2rem;
+    line-height: 1.6;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.final {
+    margin-top: 40px;
+    font-size: 2.8rem;
+    color: #ff7aa2;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<div id="startScreen" onclick="start()">
+Tap here… I need to tell you something.
+</div>
+
+<div id="message">
+    <p>
+    For a second, I want you to just breathe.
+    </p>
+
+    <p>
+    Because I know life has not always been gentle with you.  
+    I know your heart has had to protect itself.  
+    I know sometimes love has come with pain attached to it.
+    </p>
+
+    <p>
+    But I need you to hear this clearly.  
+    You are not alone anymore.
+    </p>
+
+    <p>
+    I am not here to hurt you.  
+    I am not here to leave you.  
+    I am not here to be another chapter you have to recover from.
+    </p>
+
+    <p>
+    I am here because loving you feels like home.  
+    Because choosing you feels right.  
+    Because when I picture my future, you are in it.
+    </p>
+
+    <p>
+    And if you ever doubt how deeply you are loved…  
+    I made this just so you could open it and feel it.
+    </p>
+
+    <div class="final">
+        I love you forever,  
+        Jasmine Marie Rodriguez.
+    </div>
+</div>
+
+<script>
+function start() {
+    document.getElementById("startScreen").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
